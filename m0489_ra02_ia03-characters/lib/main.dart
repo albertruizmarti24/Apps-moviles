@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'dart:convert';
 import 'package:flutter/services.dart';
+import 'package:http/http.dart' as http;
 
 void main() {
   runApp(const MyApp());
@@ -33,12 +34,12 @@ class HomePage extends StatefulWidget {
 class _HomePageState extends State<HomePage> {
   List _items = [];
 
-  // Fetch content from the json file
-  Future<void> readJson() async {
-    final String response = await rootBundle.loadString('assets/sample.json');
-    final data = await json.decode(response);
+  Future<void> loadData() async {
+    final response = await http.get(Uri.parse(
+        'https://raw.githubusercontent.com/akabab/starwars-api/0.2.1/api/all.json'));
+    final data = json.decode(response.body);
     setState(() {
-      _items = data["items"];
+      _items = data;
     });
   }
 
@@ -48,7 +49,7 @@ class _HomePageState extends State<HomePage> {
       appBar: AppBar(
         centerTitle: true,
         title: const Text(
-          'Salesians Sarrià 24/25',
+          'Albert Ruiz, curs 2026/27',
         ),
       ),
       body: Padding(
@@ -56,7 +57,7 @@ class _HomePageState extends State<HomePage> {
         child: Column(
           children: [
             ElevatedButton(
-              onPressed: readJson,
+              onPressed: loadData,
               child: const Text('Load Data'),
             ),
             // Display the data loaded from sample.json
@@ -70,9 +71,10 @@ class _HomePageState extends State<HomePage> {
                           margin: const EdgeInsets.all(10),
                           color: Colors.amber.shade100,
                           child: ListTile(
-                            leading: Text(_items[index]["id"]),
+                            leading: Image.network(_items[index]["image"],
+                                width: 50),
                             title: Text(_items[index]["name"]),
-                            subtitle: Text(_items[index]["description"]),
+                            subtitle: Text("${_items[index]["gender"]}"),
                           ),
                         );
                       },

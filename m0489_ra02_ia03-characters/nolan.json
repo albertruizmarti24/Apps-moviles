@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Memento",
+    "year": 2000,
+    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/memento.jpg"
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/dark_knight.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Inception",
+    "year": 2010,
+    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/inception"
+  }
+]
