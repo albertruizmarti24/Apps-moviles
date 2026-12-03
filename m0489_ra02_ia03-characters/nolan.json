@@ -15,6 +15,19 @@
     "id": 3,
     "title": "Inception",
     "year": 2010,
-    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/inception"
+    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/inception.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Oppenheimer",
+    "year": 2023,
+    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/oppenheimer.jpeg"
+  },
+  {
+    "id": 5,
+    "title": "The Odyssey",
+    "year": 2026,
+    "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/the_odyssey.jpg"
   }
 ]
+
