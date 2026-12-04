@@ -3,31 +3,45 @@
     "id": 1,
     "title": "Memento",
     "year": 2000,
+    "genre": "Thriller",
+    "duration": 113,
+    "synopsis": "Un home amb pèrdua de memòria a curt termini busca l'assassí de la seva dona fent servir notes, fotografies i tatuatges, mentre la història s'explica en ordre invers.",
     "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/memento.jpg"
   },
   {
     "id": 2,
     "title": "The Dark Knight",
     "year": 2008,
+    "genre": "Acció / Thriller",
+    "duration": 152,
+    "synopsis": "Batman, el tinent Gordon i el fiscal Harvey Dent s'alien per desmantellar el crim organitzat de Gotham, però l'aparició del Joker ho sumeix tot en el caos.",
     "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/dark_knight.jpg"
   },
   {
     "id": 3,
     "title": "Inception",
     "year": 2010,
+    "genre": "Ciència-ficció",
+    "duration": 148,
+    "synopsis": "Un lladre especialitzat a robar secrets a través dels somnis rep una última missió: implantar una idea en la ment d'un home.",
     "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/inception.jpg"
   },
   {
     "id": 4,
     "title": "Oppenheimer",
     "year": 2023,
+    "genre": "Drama",
+    "duration": 180,
+    "synopsis": "La història de J. Robert Oppenheimer, el físic que va dirigir el Projecte Manhattan i el desenvolupament de la primera bomba atòmica, i de les conseqüències que això va tenir per a ell.",
     "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/oppenheimer.jpeg"
   },
   {
     "id": 5,
     "title": "The Odyssey",
     "year": 2026,
+    "genre": "Aventura",
+    "duration": null,
+    "synopsis": "Adaptació de l'epopeia d'Homer: el llarg i perillós viatge d'Ulisses per tornar a Ítaca després de la guerra de Troia.",
     "poster": "https://raw.githubusercontent.com/albertruizmarti24/Apps-moviles/main/m0489_ra02_ia03-characters/img/the_odyssey.jpg"
   }
 ]
-
